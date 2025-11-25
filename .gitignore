@@ -1,0 +1,17 @@
+# Ambiente Virtual (NÃO SOBE)
+auto_venv/
+venv/
+env/
+
+# Arquivos temporários do Python (NÃO SOBE)
+__pycache__/
+*.pyc
+
+# Arquivos de sistema e VS Code
+.vscode/
+.DS_Store
+
+# Credenciais (SEGURANÇA: NUNCA SUBA ISSO)
+credentials.json
+secrets.toml
+.env

@@ -1,0 +1,19 @@
+[theme]
+# A Cor de Impacto (Azul Tech)
+# Usada em botões, links, seletores e na barra lateral.
+primaryColor="#3B82F6"
+
+# O Fundo (Conforto)
+# Um "charcoal" escuro e profissional, melhor que preto puro.
+backgroundColor="#0D1117"
+
+# Fundo Secundário (Conforto)
+# A cor da barra lateral e do "bloco" do data_editor.
+secondaryBackgroundColor="#161B22"
+
+# O Texto (Legibilidade)
+# Um branco-cinza suave, confortável de ler.
+textColor="#E0E0E0"
+
+# Fonte padrão (limpa)
+font="sans serif"
